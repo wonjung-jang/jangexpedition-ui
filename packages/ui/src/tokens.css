@@ -1,0 +1,54 @@
+/* 모든 프로젝트가 함께 쓰는 값. 색은 블로그 globals.css에서 옮겼다 */
+:root {
+  /* 색 */
+  --ui-bg: #ffffff;
+  --ui-fg: #191f28; /* 제목, UI 글자 */
+  --ui-fg-body: #333d4b; /* 긴 글 */
+  --ui-muted: #6b7684;
+  --ui-band: #f2f4f6; /* 연한 바탕 */
+  --ui-line: #e5e8eb;
+  --ui-accent: #3182f6; /* 선, 테두리, 포커스. 흰 바탕의 작은 글자에는 쓰지 않는다 */
+  --ui-accent-text: #1b64da; /* 포인트 색 글자 */
+  --ui-accent-soft: #e8f3ff;
+
+  /* 간격 */
+  --ui-space-1: 0.25rem; /* 4 */
+  --ui-space-2: 0.5rem; /* 8 */
+  --ui-space-3: 0.75rem; /* 12 */
+  --ui-space-4: 1rem; /* 16 */
+  --ui-space-6: 1.5rem; /* 24 */
+  --ui-space-8: 2rem; /* 32 */
+  --ui-space-12: 3rem; /* 48 */
+  --ui-space-16: 4rem; /* 64 */
+
+  /* 글자: 크기 / 줄 높이. font-size와 line-height에 짝으로 쓴다 */
+  --ui-text-caption: 0.8125rem; /* 13 */
+  --ui-leading-caption: 1.25rem; /* 20 */
+  --ui-text-label: 0.9375rem; /* 15. 입력 칸에는 body를 쓴다. 16px보다 작으면 iPhone Safari가 확대한다 */
+  --ui-leading-label: 1.5rem; /* 24 */
+  --ui-text-body: 1.0625rem; /* 17 */
+  --ui-leading-body: 1.75rem; /* 28 */
+  --ui-text-h4: 1.25rem; /* 20 */
+  --ui-leading-h4: 1.75rem; /* 28 */
+  --ui-text-h3: 1.5rem; /* 24 */
+  --ui-leading-h3: 2rem; /* 32 */
+  --ui-text-h2: 1.875rem; /* 30 */
+  --ui-leading-h2: 2.5rem; /* 40 */
+
+  color-scheme: light;
+}
+
+/* 블로그는 .dark, Docusaurus는 [data-theme='dark']로 다크 모드를 켠다 */
+.dark,
+[data-theme='dark'] {
+  --ui-bg: #0f1217;
+  --ui-fg: #e3e6ec;
+  --ui-fg-body: #d0d5db;
+  --ui-muted: #969ba2;
+  --ui-band: #181b21;
+  --ui-line: #272b31;
+  --ui-accent: #4593fc;
+  --ui-accent-text: #4593fc;
+  --ui-accent-soft: rgb(69 147 252 / 0.16);
+  color-scheme: dark;
+}

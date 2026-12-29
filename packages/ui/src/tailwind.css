@@ -1,0 +1,12 @@
+/* Tailwind v4를 쓰는 프로젝트만 tokens.css 다음에 가져온다. bg-accent, text-muted 같은 이름이 생긴다 */
+@theme inline {
+  --color-bg: var(--ui-bg);
+  --color-fg: var(--ui-fg);
+  --color-fg-body: var(--ui-fg-body);
+  --color-muted: var(--ui-muted);
+  --color-band: var(--ui-band);
+  --color-line: var(--ui-line);
+  --color-accent: var(--ui-accent);
+  --color-accent-text: var(--ui-accent-text);
+  --color-accent-soft: var(--ui-accent-soft);
+}
