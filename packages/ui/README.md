@@ -1,6 +1,6 @@
 # @jangexpedition/ui
 
-블로그와 사이드 프로젝트가 함께 쓰는 React 디자인 시스템. 0.x 동안에는 이름과 모양이 바뀔 수 있다.
+개인적으로 만드는 여러 프로젝트에서 함께 쓰는 React 디자인 시스템. 0.x 동안에는 이름과 모양이 바뀔 수 있다.
 
 ```bash
 pnpm add @jangexpedition/ui
