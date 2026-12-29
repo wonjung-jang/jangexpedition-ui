@@ -1,2 +1,7 @@
 packages:
   - packages/*
+  - site
+
+# 후원 안내만 띄우는 스크립트라 실행하지 않는다
+allowBuilds:
+  core-js: false
