@@ -1,6 +1,6 @@
 # @jangexpedition/ui
 
-블로그와 사이드 프로젝트가 함께 쓰는 디자인 시스템. 지금은 토큰(색, 간격, 글자)과 `Button`이 있고 npm에는 아직 올리지 않았다.
+개인적으로 만드는 여러 프로젝트에서 함께 쓰는 디자인 시스템. 지금은 토큰(색, 간격, 글자)과 `Button`이 있고 npm에는 아직 올리지 않았다.
 
 ```css
 @import '@jangexpedition/ui/tokens.css';
