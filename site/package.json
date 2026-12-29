@@ -1,0 +1,18 @@
+{
+  "name": "site",
+  "private": true,
+  "scripts": {
+    "ui": "pnpm --dir ../packages/ui build",
+    "dev": "pnpm run ui && docusaurus start",
+    "build": "pnpm run ui && docusaurus build"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@jangexpedition/ui": "workspace:*",
+    "@mdx-js/react": "^3.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "browserslist": ["defaults"]
+}

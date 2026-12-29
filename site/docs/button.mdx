@@ -1,0 +1,98 @@
+---
+title: Button
+description: 저장, 취소, 삭제처럼 무언가를 실행하는 버튼
+---
+
+import { Button } from '@jangexpedition/ui'
+
+저장, 취소, 삭제처럼 **무언가를 실행할 때** 씁니다.
+
+<div className="example">
+  <Button>저장</Button>
+  <Button variant="secondary">취소</Button>
+  <Button variant="danger">이력서 삭제</Button>
+</div>
+
+```tsx
+import { Button } from '@jangexpedition/ui'
+
+<Button>저장</Button>
+<Button variant="secondary">취소</Button>
+<Button variant="danger">이력서 삭제</Button>
+```
+
+## 뜻 고르기
+
+색이 아니라 뜻으로 고릅니다.
+
+| `variant` | 언제 |
+| --- | --- |
+| `primary` | 가장 중요한 행동 |
+| `secondary` | 취소처럼 그 밖의 행동 |
+| `danger` | 삭제처럼 되돌리기 어려운 행동 |
+
+## 채우는 방법
+
+`outline`은 바탕을 비우고 글자와 테두리에 색을 씁니다. 같은 뜻이지만 덜 눈에 띄어야 할 때 고릅니다.
+
+<div className="example">
+  <Button appearance="outline">저장</Button>
+  <Button variant="secondary" appearance="outline">취소</Button>
+  <Button variant="danger" appearance="outline">이력서 삭제</Button>
+</div>
+
+```tsx
+<Button variant="danger" appearance="outline">이력서 삭제</Button>
+```
+
+## 크기
+
+<div className="example">
+  <Button size="sm">작게</Button>
+  <Button size="md">기본</Button>
+  <Button size="lg">크게</Button>
+</div>
+
+```tsx
+<Button size="sm">작게</Button>
+<Button size="md">기본</Button>
+<Button size="lg">크게</Button>
+```
+
+높이는 28px, 40px, 52px입니다.
+
+## 쓸 수 없는 상태
+
+<div className="example">
+  <Button disabled>저장</Button>
+</div>
+
+```tsx
+<Button disabled>저장</Button>
+```
+
+## 폼에서 쓰기
+
+HTML 버튼은 원래 폼을 제출하지만, `Button`의 `type` 기본값은 `button`입니다. 폼 안의 "취소"가 폼을 제출하는 실수를 막으려는 것입니다. 제출하는 버튼에는 `type="submit"`을 적습니다.
+
+```tsx
+<form onSubmit={save}>
+  <Button variant="secondary" onClick={close}>취소</Button>
+  <Button type="submit">저장</Button>
+</form>
+```
+
+## 페이지를 옮길 때는 쓰지 않기
+
+다른 페이지로 가는 것은 버튼이 아니라 링크(`<a>`)입니다. 버튼으로 만들면 새 탭으로 열거나 주소를 복사할 수 없습니다. 버튼처럼 생긴 링크는 아직 제공하지 않습니다.
+
+## Props
+
+`<button>`이 받는 속성을 모두 받습니다. 아래는 더한 속성과 기본값이 다른 속성입니다.
+
+| 이름 | 값 | 기본값 |
+| --- | --- | --- |
+| `variant` | `primary`, `secondary`, `danger` | `primary` |
+| `appearance` | `solid`, `outline` | `solid` |
+| `size` | `sm`, `md`, `lg` | `md` |
+| `type` | `button`, `submit`, `reset` | `button` |

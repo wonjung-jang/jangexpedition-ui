@@ -1,4 +1,6 @@
 node_modules/
 dist/
+.docusaurus/
+site/build/
 *.tgz
 .DS_Store
