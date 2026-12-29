@@ -3,7 +3,8 @@ title: Button
 description: 저장, 취소, 삭제처럼 무언가를 실행하는 버튼
 ---
 
-import { Button } from '@jangexpedition/ui'
+import Link from '@docusaurus/Link'
+import { Button, buttonClass } from '@jangexpedition/ui'
 
 저장, 취소, 삭제처럼 **무언가를 실행할 때** 씁니다.
 
@@ -82,9 +83,24 @@ HTML 버튼은 원래 폼을 제출하지만, `Button`의 `type` 기본값은 `b
 </form>
 ```
 
-## 페이지를 옮길 때는 쓰지 않기
+## 버튼처럼 생긴 링크
 
-다른 페이지로 가는 것은 버튼이 아니라 링크(`<a>`)입니다. 버튼으로 만들면 새 탭으로 열거나 주소를 복사할 수 없습니다. 버튼처럼 생긴 링크는 아직 제공하지 않습니다.
+다른 페이지로 가는 것은 버튼이 아니라 링크(`<a>`)입니다. 버튼으로 만들면 새 탭으로 열거나 주소를 복사할 수 없습니다. `Button`은 언제나 `<button>`을 만들므로, 링크에는 `buttonClass`로 모양만 입힙니다.
+
+<div className="example">
+  <Link to="/" className={buttonClass()}>시작하기로</Link>
+  <Link to="/" className={buttonClass({ variant: 'secondary', size: 'sm' })}>시작하기로</Link>
+</div>
+
+```tsx
+import { buttonClass } from '@jangexpedition/ui'
+import Link from 'next/link' // 프로젝트에서 쓰는 링크
+
+<Link href="/" className={buttonClass()}>시작하기로</Link>
+<Link href="/" className={buttonClass({ variant: 'secondary', size: 'sm' })}>시작하기로</Link>
+```
+
+`buttonClass`는 `variant`, `appearance`, `size`를 받아 클래스 이름을 돌려줍니다. 기본값은 `Button`과 같습니다.
 
 ## Props
 

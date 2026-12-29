@@ -23,5 +23,13 @@ import { Button } from '@jangexpedition/ui'
 <Button variant="danger" appearance="outline" size="sm">이력서 삭제</Button>
 ```
 
+링크를 버튼 모양으로 그릴 때는 `buttonClass`로 클래스 이름을 받아 입힌다.
+
+```tsx
+import { buttonClass } from '@jangexpedition/ui'
+
+<a href="/" className={buttonClass({ size: 'lg' })}>홈으로</a>
+```
+
 - React 19가 필요하다
 - 다크 모드는 `.dark` 클래스나 `data-theme="dark"`로 켠다

@@ -11,6 +11,7 @@
     font-family: inherit;
     font-weight: 600;
     white-space: nowrap;
+    text-decoration: none; /* 링크에 입힐 때 밑줄을 없앤다 */
     cursor: pointer;
   }
 
@@ -28,6 +29,10 @@
   .ui-button-lg { padding: var(--ui-space-3) var(--ui-space-6); font-size: var(--ui-text-body); line-height: var(--ui-leading-body); }
 
   .ui-button:focus-visible { outline: 2px solid var(--ui-accent); outline-offset: 3px; }
+  /* 링크에 입혔을 때 문서 사이트의 a:hover가 글자색과 밑줄을 바꾸지 않게 한다 */
+  .ui-button:hover { text-decoration: none; }
+  .ui-button-solid:hover { color: var(--on-fill); }
+  .ui-button-outline:hover { color: var(--ink); }
   .ui-button-solid:active { background: var(--fill-hover); }
   .ui-button-outline:active { background: var(--ui-band); }
   /* 휴대폰에서는 누른 뒤에도 hover가 남아서, 마우스가 있을 때만 쓴다 */
