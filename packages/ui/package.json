@@ -1,8 +1,14 @@
 {
   "name": "@jangexpedition/ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "개인적으로 만드는 여러 프로젝트에서 함께 쓰는 디자인 시스템",
   "license": "MIT",
+  "homepage": "https://github.com/wonjung-jang/jangexpedition-ui#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wonjung-jang/jangexpedition-ui.git",
+    "directory": "packages/ui"
+  },
   "type": "module",
   "files": [
     "dist",
