@@ -3,11 +3,35 @@
   "version": "0.0.0",
   "description": "블로그와 사이드 프로젝트가 함께 쓰는 디자인 시스템",
   "type": "module",
-  "files": ["src"],
-  "sideEffects": ["*.css"],
+  "files": [
+    "dist",
+    "src/*.css"
+  ],
+  "sideEffects": [
+    "*.css"
+  ],
   "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./styles.css": "./src/styles.css",
     "./tokens.css": "./src/tokens.css",
     "./tailwind.css": "./src/tailwind.css"
   },
-  "publishConfig": { "access": "public" }
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "tsc"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.3.1",
+    "typescript": "^7.1.2"
+  }
 }
